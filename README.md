@@ -6,7 +6,7 @@
 
 ## Setup: 
 1. Clone the repository on your machine, then run command: git clone https://github.com/ilcand/Telemetry
-2. Use CLI Terminal and run cd telemetry-php 
+2. Use CLI Terminal and run: cd Telemetry 
 3. Run command: composer install 
 
 ## Run Example:
